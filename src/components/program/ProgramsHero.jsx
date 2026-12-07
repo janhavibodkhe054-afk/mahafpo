@@ -5,21 +5,15 @@ import {
   Clock3,
   Languages,
   Monitor,
-  CreditCard,
   CheckCircle2,
   Users,
   Building2,
   GraduationCap,
   ArrowRight,
+  MessageCircle,
 } from "lucide-react";
 
 const HeroSection = () => {
-  const razorpayPaymentLink = "https://rzp.io/rzp/96dAN59";
-
-  const openRazorpayPayment = () => {
-    window.open(razorpayPaymentLink, "_blank", "noopener,noreferrer");
-  };
-
   const workshopDetails = [
     {
       icon: CalendarDays,
@@ -470,69 +464,26 @@ const HeroSection = () => {
                     lg:text-[38px]
                   "
                 >
-                  ₹99
+                  ₹199
                 </span>
               </div>
             </div>
 
-            {/* =========================================
-                RAZORPAY PAYMENT BUTTON
-            ========================================= */}
-
-            <button
-              type="button"
-              onClick={openRazorpayPayment}
-              className="
-                group
-                mt-3
-                flex
-                min-h-[62px]
-                w-full
-                cursor-pointer
-                items-center
-                justify-center
-                gap-2.5
-                rounded-[18px]
-                bg-orange-400
-                px-4
-                py-3
-                text-center
-                text-[15px]
-                font-semibold
-                leading-5
-                text-white
-                shadow-[0_14px_35px_rgba(223,100,38,0.22)]
-                transition-all
-                duration-300
-
-                sm:mt-4
-                sm:min-h-[68px]
-                sm:gap-3
-                sm:px-5
-                sm:text-[18px]
-
-                hover:-translate-y-1
-                hover:bg-[#D75B20]
-                hover:shadow-[0_18px_42px_rgba(223,100,38,0.28)]
-              "
+            {/* WHATSAPP GROUP BUTTON */}
+            <a
+              href="https://chat.whatsapp.com/KI0LEiWm80O3iDIFDrBdPc?s=cl&p=a&iam=2"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group mt-3 flex min-h-[56px] w-full items-center justify-center gap-3 rounded-[18px] bg-[#168A45] px-4 py-3 text-center text-[15px] font-semibold text-white shadow-[0_10px_25px_rgba(22,138,69,0.18)] transition-all duration-300 hover:-translate-y-1 hover:bg-[#11743A] sm:text-[17px]"
             >
-              <CreditCard size={23} strokeWidth={2} className="shrink-0" />
+              <MessageCircle size={23} className="shrink-0" />
+              <span>WhatsApp ग्रुपमध्ये सहभागी व्हा</span>
+              <ArrowRight size={19} className="shrink-0 transition-transform group-hover:translate-x-1" />
+            </a>
 
-              <span>आजच ऑनलाइन नोंदणी करा – ₹99</span>
-
-              <ArrowRight
-                size={20}
-                className="
-                  hidden
-                  shrink-0
-                  transition-transform
-                  duration-300
-                  group-hover:translate-x-1
-
-                  min-[390px]:block
-                "
-              />
-            </button>
+            <p className="mt-2 text-center text-[12px] text-[#756E64] sm:text-[13px]">
+              प्रशिक्षणाची अधिक माहिती व नोंदणी प्रक्रियेसाठी WhatsApp ग्रुपमध्ये सहभागी व्हा.
+            </p>
 
             {/* =========================================
                 STATS

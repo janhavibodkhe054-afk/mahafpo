@@ -2,8 +2,8 @@ import React from "react";
 import { motion } from "framer-motion";
 
 const MentorSection = () => {
-  const openRazorpayPayment = () => {
-    window.open("https://rzp.io/rzp/96dAN59", "_blank", "noopener,noreferrer");
+  const joinWhatsAppGroup = () => {
+    window.open("https://chat.whatsapp.com/KI0LEiWm80O3iDIFDrBdPc?s=cl&p=a&iam=2", "_blank", "noopener,noreferrer");
   };
 
   return (
@@ -344,7 +344,7 @@ const MentorSection = () => {
             ================================================== */}
             <motion.button
               type="button"
-              onClick={openRazorpayPayment}
+              onClick={joinWhatsAppGroup}
               whileHover={{
                 y: -3,
                 scale: 1.01,
@@ -367,9 +367,9 @@ const MentorSection = () => {
                 rounded-full
 
                 bg-gradient-to-r
-                from-[#DF571E]
-                via-[#EF7128]
-                to-[#E98249]
+                from-[#117438]
+                via-[#168A45]
+                to-[#168A45]
 
                 px-6
                 py-3.5
@@ -378,12 +378,12 @@ const MentorSection = () => {
                 font-semibold
                 text-white
 
-                shadow-[0_14px_32px_rgba(225,92,31,0.25)]
+                shadow-[0_14px_32px_rgba(22,138,69,0.25)]
 
                 transition-all
                 duration-300
 
-                hover:shadow-[0_20px_45px_rgba(225,92,31,0.35)]
+                hover:shadow-[0_20px_45px_rgba(22,138,69,0.35)]
 
                 sm:text-[16px]
               "
@@ -412,7 +412,7 @@ const MentorSection = () => {
               />
 
               <span className="relative z-10">
-                आजच नोंदणी करा – ₹99
+                WhatsApp ग्रुपमध्ये सहभागी व्हा
               </span>
 
               <span
@@ -436,6 +436,9 @@ const MentorSection = () => {
                 →
               </span>
             </motion.button>
+            <p className="mt-3 max-w-[500px] text-center text-[13px] leading-6 text-[#625C55] sm:text-[14px]">
+              प्रवेश फी ₹199 प्रति व्यक्ती • नोंदणीच्या माहितीसाठी WhatsApp ग्रुपमध्ये सहभागी व्हा.
+            </p>
           </motion.div>
         </div>
       </div>

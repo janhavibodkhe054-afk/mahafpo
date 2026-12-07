@@ -1,5 +1,6 @@
 import React from "react";
 import { motion } from "framer-motion";
+import { MessageCircle } from "lucide-react";
 
 const WorkshopForWho = () => {
   const items = [
@@ -77,8 +78,8 @@ const WorkshopForWho = () => {
     },
   };
 
-  const openRazorpayPayment = () => {
-    window.open("https://rzp.io/rzp/96dAN59", "_blank", "noopener,noreferrer");
+  const joinWhatsAppGroup = () => {
+    window.open("https://chat.whatsapp.com/KI0LEiWm80O3iDIFDrBdPc?s=cl&p=a&iam=2", "_blank", "noopener,noreferrer");
   };
 
   return (
@@ -322,7 +323,7 @@ const WorkshopForWho = () => {
         >
           <motion.button
             type="button"
-            onClick={openRazorpayPayment}
+            onClick={joinWhatsAppGroup}
             whileHover={{
               y: -4,
               scale: 1.015,
@@ -344,18 +345,18 @@ const WorkshopForWho = () => {
               overflow-hidden
               rounded-full
               bg-gradient-to-r
-              from-[#E75B1D]
-              via-[#F17724]
-              to-[#E95F1F]
+              from-[#168A45]
+              via-[#19964B]
+              to-[#117438]
               px-6
               py-4
               text-[15px]
               font-semibold
               text-white
-              shadow-[0_15px_35px_rgba(229,91,29,0.28)]
+              shadow-[0_15px_35px_rgba(22,138,69,0.28)]
               transition-shadow
               duration-300
-              hover:shadow-[0_20px_45px_rgba(229,91,29,0.38)]
+              hover:shadow-[0_20px_45px_rgba(22,138,69,0.38)]
               sm:text-[17px]
             "
           >
@@ -383,7 +384,7 @@ const WorkshopForWho = () => {
               "
             />
 
-            {/* PAYMENT ICON */}
+            {/* WHATSAPP ICON */}
 
             <span
               className="
@@ -401,11 +402,11 @@ const WorkshopForWho = () => {
                 text-[21px]
               "
             >
-              ₹
+              <MessageCircle size={22} />
             </span>
 
             <span className="relative z-10">
-              आजच नोंदणी करा – ₹99
+              WhatsApp ग्रुपमध्ये सहभागी व्हा
             </span>
 
             <span
@@ -418,9 +419,9 @@ const WorkshopForWho = () => {
                 items-center
                 justify-center
                 rounded-full
-                bg-[#FFE47C]
+                bg-white/15
                 text-[21px]
-                text-[#D95119]
+                text-white
                 transition-transform
                 duration-300
                 group-hover:translate-x-1
@@ -429,6 +430,9 @@ const WorkshopForWho = () => {
               →
             </span>
           </motion.button>
+          <p className="mt-3 text-center text-[13px] text-[#6E6A63] sm:text-[14px]">
+            प्रवेश फी ₹199 प्रति व्यक्ती • नोंदणीच्या माहितीसाठी WhatsApp ग्रुपमध्ये सहभागी व्हा.
+          </p>
         </motion.div>
       </div>
     </section>

@@ -1,10 +1,11 @@
 import React from "react";
 import { motion } from "framer-motion";
+import { MessageCircle } from "lucide-react";
 
 const FinalCTA = () => {
-  const openRazorpayPayment = () => {
+  const joinWhatsAppGroup = () => {
     window.open(
-      "https://rzp.io/rzp/96dAN59",
+      "https://chat.whatsapp.com/KI0LEiWm80O3iDIFDrBdPc?s=cl&p=a&iam=2",
       "_blank",
       "noopener,noreferrer"
     );
@@ -91,10 +92,12 @@ const FinalCTA = () => {
           घरबसल्या सहभागी व्हा.
         </motion.p>
 
-        {/* CTA */}
+        {/* =====================================
+            WHATSAPP GROUP BUTTON
+        ====================================== */}
         <motion.button
           type="button"
-          onClick={openRazorpayPayment}
+          onClick={joinWhatsAppGroup}
           initial={{ opacity: 0, y: 15 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
@@ -120,15 +123,21 @@ const FinalCTA = () => {
             cursor-pointer
             items-center
             justify-center
+            gap-3
             overflow-hidden
             rounded-full
-            bg-white
-            px-6
+            border
+            border-white/20
+            bg-[#168A45]
+            px-5
             py-4
             text-[15px]
             font-semibold
-            text-[#D95722]
+            text-white
             shadow-[0_18px_45px_rgba(91,38,15,0.18)]
+            transition-colors
+            duration-300
+            hover:bg-[#117438]
             sm:text-[17px]
           "
         >
@@ -150,27 +159,33 @@ const FinalCTA = () => {
               h-[180%]
               w-[45px]
               rotate-[20deg]
-              bg-[#E86125]/10
+              bg-white/20
               blur-[5px]
             "
           />
 
+          <MessageCircle
+            size={23}
+            strokeWidth={2}
+            className="relative z-10 shrink-0"
+          />
+
           <span className="relative z-10">
-            आजच ऑनलाइन नोंदणी करा – ₹99
+            WhatsApp ग्रुपमध्ये सहभागी व्हा
           </span>
 
           <span
             className="
               relative
               z-10
-              ml-3
               flex
               h-[34px]
               w-[34px]
+              shrink-0
               items-center
               justify-center
               rounded-full
-              bg-[#FFF0E8]
+              bg-white/15
               text-[20px]
               transition-transform
               duration-300
@@ -189,7 +204,7 @@ const FinalCTA = () => {
           transition={{ delay: 0.35 }}
           className="mt-5 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-[12px] text-white/80 sm:text-[13px]"
         >
-          <span>प्रवेश फी ₹99 प्रति व्यक्ती</span>
+          <span>प्रवेश फी ₹199 प्रति व्यक्ती</span>
 
           <span className="hidden h-[4px] w-[4px] rounded-full bg-white/50 sm:block" />
 
@@ -215,10 +230,17 @@ const FinalCTA = () => {
           <span>सकाळी ११ ते सायंकाळी ५.३०</span>
         </motion.div>
 
-        {/* SECURE PAYMENT */}
-        <p className="mt-4 text-[11px] text-white/70 sm:text-[12px]">
-          🔒 Razorpay द्वारे सुरक्षित ऑनलाइन पेमेंट
-        </p>
+        {/* WHATSAPP NOTE */}
+        <motion.p
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
+          viewport={{ once: true }}
+          transition={{ delay: 0.45 }}
+          className="mx-auto mt-4 max-w-[510px] text-[11px] leading-5 text-white/80 sm:text-[12px]"
+        >
+          प्रशिक्षणाची अधिक माहिती व नोंदणी प्रक्रियेसाठी
+          आजच WhatsApp ग्रुपमध्ये सहभागी व्हा.
+        </motion.p>
       </div>
 
       {/* TOP LIGHT */}

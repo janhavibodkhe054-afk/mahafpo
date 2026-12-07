@@ -2,9 +2,9 @@ import React from "react";
 import { motion } from "framer-motion";
 
 const WorkshopOffer = () => {
-  const openRazorpayPayment = () => {
+  const joinWhatsAppGroup = () => {
     window.open(
-      "https://rzp.io/rzp/96dAN59",
+      "https://chat.whatsapp.com/KI0LEiWm80O3iDIFDrBdPc?s=cl&p=a&iam=2",
       "_blank",
       "noopener,noreferrer"
     );
@@ -122,7 +122,7 @@ const WorkshopOffer = () => {
 
               <div className="mt-1 flex items-center justify-center">
                 <span className="text-[48px] font-bold leading-none text-[#E86125] sm:text-[62px]">
-                  ₹99
+                  ₹199
                 </span>
               </div>
 
@@ -188,7 +188,7 @@ const WorkshopOffer = () => {
             <div className="mx-auto mt-8 max-w-[590px]">
               <motion.button
                 type="button"
-                onClick={openRazorpayPayment}
+                onClick={joinWhatsAppGroup}
                 whileHover={{
                   y: -3,
                   scale: 1.01,
@@ -208,19 +208,19 @@ const WorkshopOffer = () => {
                   overflow-hidden
                   rounded-full
                   bg-gradient-to-r
-                  from-[#DE5A22]
-                  via-[#EC702C]
-                  to-[#E68A50]
+                  from-[#117438]
+                  via-[#168A45]
+                  to-[#168A45]
                   px-6
                   py-4
                   text-center
                   text-[15px]
                   font-semibold
                   text-white
-                  shadow-[0_15px_35px_rgba(225,92,31,0.25)]
+                  shadow-[0_15px_35px_rgba(22,138,69,0.25)]
                   transition-shadow
                   duration-300
-                  hover:shadow-[0_20px_45px_rgba(225,92,31,0.38)]
+                  hover:shadow-[0_20px_45px_rgba(22,138,69,0.38)]
                   sm:text-[17px]
                 "
               >
@@ -248,7 +248,7 @@ const WorkshopOffer = () => {
                 />
 
                 <span className="relative z-10">
-                  आजच ऑनलाइन नोंदणी करा – ₹99
+                  WhatsApp ग्रुपमध्ये सहभागी व्हा
                 </span>
 
                 <span
@@ -273,43 +273,9 @@ const WorkshopOffer = () => {
                 </span>
               </motion.button>
 
-              {/* QR CODE */}
-              <div className="mt-6 flex flex-col items-center text-center">
-                <div className="mb-4 flex w-full items-center gap-3">
-                  <div className="h-px flex-1 bg-[#EEE5DB]" />
-                  <span className="text-[12px] text-[#81766C]">किंवा</span>
-                  <div className="h-px flex-1 bg-[#EEE5DB]" />
-                </div>
-                <motion.div
-                  initial={{ opacity: 0, y: 10 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
-                  className="rounded-[18px] border border-[#EEE5DB] bg-white p-3 shadow-sm"
-                >
-                  <img
-                    src="/mahafpo-payment-qr.png"
-                    alt="MAHAFPO Razorpay ऑनलाइन नोंदणी QR Code"
-                    width={200}
-                    height={200}
-                    className="h-auto w-[180px] sm:w-[200px]"
-                  />
-                </motion.div>
-                <p className="mt-3 text-[14px] font-semibold text-[#332E29] sm:text-[15px]">
-                  QR Code स्कॅन करा आणि ऑनलाइन नोंदणी करा
-                </p>
-                <p className="mt-1 text-[13px] font-medium text-[#E86125]">
-                  प्रवेश फी – ₹99 प्रति व्यक्ती
-                </p>
-              </div>
-
-              {/* BOTTOM NOTE */}
-              <div className="mt-4 flex items-center justify-center gap-2 text-center">
-                <span className="text-[13px]">🔒</span>
-
-                <p className="text-[11px] font-normal text-[#81766C] sm:text-[12px]">
-                  Razorpay द्वारे सुरक्षित ऑनलाइन पेमेंट
-                </p>
-              </div>
+              <p className="mt-4 text-center text-[12px] leading-5 text-[#81766C] sm:text-[13px]">
+                प्रशिक्षणाची अधिक माहिती व नोंदणी प्रक्रियेसाठी WhatsApp ग्रुपमध्ये सहभागी व्हा.
+              </p>
             </div>
           </div>
         </motion.div>

@@ -30,20 +30,6 @@ const Program = () => {
       <WorkshopOffer/>
       <FAQWorkshopDetails/>
       <FinalCTA/>
-
-
-
-      {/* <WhyWorkshop/>
-      <WorkshopTopics/>
-      <WhoShouldAttend/> */}
-      {/* <WorkshopDetails/> */}
-      {/* <WhatYouTakeBack/>
-      <MahaFPOTrust/> */}
-      
-      
-
-      
-      
     </div>
   )
 }
