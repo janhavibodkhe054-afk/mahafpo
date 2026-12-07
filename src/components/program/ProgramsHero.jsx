@@ -18,12 +18,12 @@ const HeroSection = () => {
     {
       icon: CalendarDays,
       label: "दिनांक",
-      value: "१२ डिसेंबर २०२६",
+      value: "11 डिसेंबर 2026",
     },
     {
       icon: Clock3,
       label: "वेळ",
-      value: "सकाळी ११ ते सायं. ५:३०",
+      value: "सायंकाळी 7:00 ते 8:30",
     },
     {
       icon: Languages,
@@ -137,7 +137,7 @@ const HeroSection = () => {
             <span className="text-[#2F693A]">आधुनिक शेती, आधुनिक शेतकरी!</span>
             <br />
             <span className="text-orange-500">
-              MAHAFPO कॉनक्लेव
+              FPO Training – Online
             </span>
           </h1>
 

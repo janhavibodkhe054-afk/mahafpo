@@ -40,7 +40,7 @@ const FinalCTA = () => {
             sm:text-[12px]
           "
         >
-          MAHAFPO कॉनक्लेव | विशेष ऑनलाइन प्रशिक्षण
+          FPO Training – Online | विशेष ऑनलाइन प्रशिक्षण
         </motion.div>
 
         {/* HEADING */}
@@ -223,11 +223,11 @@ const FinalCTA = () => {
           transition={{ delay: 0.4 }}
           className="mt-3 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-[12px] text-white/80 sm:text-[13px]"
         >
-          <span>१२ डिसेंबर २०२६</span>
+          <span>11 डिसेंबर 2026</span>
 
           <span className="hidden h-[4px] w-[4px] rounded-full bg-white/50 sm:block" />
 
-          <span>सकाळी ११ ते सायंकाळी ५.३०</span>
+          <span>सायंकाळी 7:00 ते 8:30</span>
         </motion.div>
 
         {/* WHATSAPP NOTE */}
